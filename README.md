@@ -61,65 +61,6 @@ Poster · 2025 Korean Society of ITS Spring Conference · Jeju, South Korea · A
 ## Tech Stack
 
 <div>
-</div>
-
-<br>
-
-<div align="center">
-
-# [JunKyu Park](https://junkyu.forme.my)
-
-**Transportation · AI · Mobility Data Science**
-
-M.S. student in Smart City at Gachon University
-
-[Website](https://junkyu.forme.my) · [Email](mailto:junkyu@gachon.ac.kr)
-
-</div>
-
-<br>
-
-## About
-
-I study transportation and mobility using machine learning, big data, and simulation.
-
-`Transportation Big Data` `Mobility Prediction` `Public Transit` `Machine Learning` `ITS` `Autonomous Vehicles`
-
-## Education
-
-| Period                | School            | Degree                                               |
-| --------------------- | ----------------- | ---------------------------------------------------- |
-| Mar. 2026 – Present   | Gachon University | M.S. Student, Department of Smart City               |
-| Mar. 2020 – Aug. 2025 | Hannam University | B.S., Department of Big Data Application (GPA 4.35 / 4.5) |
-
-## Publications
-
-### Journal
-
-**[Development of an Operations–Physics Simulation Coupling Framework for Incorporating Vehicle-Type Driving Characteristics of Emerging Mobility](https://doi.org/10.12815/kits.2026.25.5.186)**
-
-**Junkyu Park**, Jaehyun So, Yongju Yi, Eunho Lee, Jiho Yeo
-
-*Journal of Korean Society of Intelligent Transport Systems*, Vol. 25, No. 5, pp. 186–204, 2026
-
-### Conference
-
-**An Analysis of the Impact of Autonomous Vehicle Penetration Rates on Traffic Flow and Safety**
-
-Poster · 2025 Korean Society of ITS Spring Conference · Jeju, South Korea · Apr. 2025
-
-## Awards
-
-| Date      | Award            | Competition                                                            |
-| --------- | ---------------- | ---------------------------------------------------------------------- |
-| Dec. 2024 | Gold Prize       | 2nd Big Data & AI Utilization Competition for Regional Problem Solving |
-| Feb. 2024 | Excellence Award | Daejeon Transportation Corporation AI Competition                      |
-| Jan. 2024 | Silver Prize     | DSC Regional Innovation Platform Project                               |
-| Dec. 2023 | Gold Prize       | 1st Big Data & AI Utilization Competition for Regional Problem Solving |
-
-## Tech Stack
-
-<div>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
