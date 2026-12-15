@@ -6,7 +6,7 @@
 
 <br>
 
-### JunKyu Park
+# JunKyu Park
 
 M.S. student in Smart City at Gachon University · [Website](https://junkyu.forme.my) · [Email](mailto:junkyu@gachon.ac.kr)
 
