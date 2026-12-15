@@ -6,19 +6,9 @@
 
 <br>
 
-<div align="center">
+### JunKyu Park
 
-# [JunKyu Park](https://junkyu.forme.my)
-
-**Transportation · AI · Mobility Data Science**
-
-M.S. student in Smart City at Gachon University
-
-[Website](https://junkyu.forme.my) · [Email](mailto:junkyu@gachon.ac.kr)
-
-</div>
-
-<br>
+M.S. student in Smart City at Gachon University · [Website](https://junkyu.forme.my) · [Email](mailto:junkyu@gachon.ac.kr)
 
 ## About
 
